@@ -1,0 +1,13 @@
+{
+  "name": "vobiz-bun-media-stream",
+  "version": "1.0.0",
+  "description": "Receive Vobiz call audio on a Bun WebSocket server and save each call as a WAV file.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "bun": ">=1.4" },
+  "scripts": {
+    "start": "bun index.js",
+    "test": "bun test"
+  }
+}
